@@ -4,7 +4,12 @@ namespace MdPreview;
 
 class MainForm : Form
 {
-    readonly TabControl tabs = new() { Dock = DockStyle.Fill, ShowToolTips = true };
+    readonly TabControl tabs = new()
+    {
+        Dock = DockStyle.Fill,
+        ShowToolTips = true,
+        DrawMode = TabDrawMode.OwnerDrawFixed
+    };
     readonly ToolStripMenuItem saveItem = new("存檔") { ShortcutKeys = Keys.Control | Keys.S };
     readonly ToolStripMenuItem closeItem = new("關閉分頁")
     {
@@ -45,6 +50,7 @@ class MainForm : Form
         Controls.Add(tabs);
         Controls.Add(menu);
 
+        tabs.DrawItem += OnDrawTab;
         tabs.MouseDown += (_, e) =>
         {
             if (e.Button == MouseButtons.Middle) middleClickTab = GetTabAt(e.Location);
@@ -168,6 +174,21 @@ class MainForm : Form
 
     void ReportOpenError(string path, Exception ex) => MessageBox.Show(this,
         $"無法開啟檔案：\n{path}\n\n{ex.Message}", "MdPreview", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+    void OnDrawTab(object? sender, DrawItemEventArgs e)
+    {
+        if (e.Index != tabs.SelectedIndex && !SystemInformation.HighContrast)
+        {
+            using var shade = new SolidBrush(Color.FromArgb(24, Color.Black));
+            e.Graphics.FillRectangle(shade, e.Bounds);
+        }
+
+        var textColor = tabs.Enabled ? tabs.ForeColor : SystemColors.GrayText;
+        TextRenderer.DrawText(e.Graphics, tabs.TabPages[e.Index].Text, e.Font, e.Bounds, textColor,
+            TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter | TextFormatFlags.SingleLine |
+            TextFormatFlags.EndEllipsis | TextFormatFlags.NoPrefix | TextFormatFlags.NoPadding);
+        e.DrawFocusRectangle();
+    }
 
     async void OnTabsMouseClick(object? sender, MouseEventArgs e)
     {
