@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>MdPreview · 20 款圖示設計提案</title>
+<style>
+:root {
+  --bg: #FFFFFF;
+  --surface: #F6F7F9;
+  --border: #E2E5EA;
+  --ink: #1B1F26;
+  --muted: #5F6774;
+  --faint: #8A919C;
+  --accent: #2456C4;
+  --hover: #F3F5F8;
+  --sel: #EAF0FC;
+  --font: "IBM Plex Sans", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --proof-light: #F3F5F8;
+  --proof-dark: #202329;
+  --proof-light-ink: #5F6774;
+  --proof-dark-ink: #ABB2BD;
+  --preview-bg: var(--surface);
+  --overlay: #00000080;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171B;
+    --surface: #1B1E23;
+    --border: #2B3038;
+    --ink: #E5E7EB;
+    --muted: #9AA1AC;
+    --faint: #737B87;
+    --accent: #86A8F7;
+    --hover: #1D2026;
+    --sel: #1E2840;
+  }
+}
+html { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.6 var(--font); }
+body[data-preview="light"] { --preview-bg: var(--proof-light); }
+body[data-preview="dark"] { --preview-bg: var(--proof-dark); }
+button, a { -webkit-tap-highlight-color: transparent; }
+button, select { font: inherit; }
+button { color: var(--ink); background: var(--surface); border: 1px solid var(--border); border-radius: 5px; padding: 7px 12px; cursor: pointer; }
+button:hover { background: var(--hover); }
+button[aria-pressed="true"] { color: var(--accent); background: var(--sel); border-color: var(--accent); }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+a { color: var(--accent); text-underline-offset: 3px; }
+[hidden] { display: none !important; }
+main { max-width: 1640px; margin: 0 auto; padding: 36px 32px 112px; }
+header { border-bottom: 1px solid var(--border); padding-bottom: 24px; }
+.eyebrow { color: var(--muted); font-size: 13px; letter-spacing: .06em; margin-bottom: 5px; }
+h1 { font-size: 28px; font-weight: 600; letter-spacing: -.025em; line-height: 1.4; margin: 0 0 9px; }
+.intro { color: var(--muted); margin: 0; max-width: 900px; }
+.toolbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin: 22px 0; }
+.controls { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; }
+.control-label { color: var(--muted); font-size: 13px; margin-right: 3px; }
+.count { color: var(--muted); font-size: 13px; }
+.grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+.card { border: 1px solid var(--border); border-radius: 6px; background: var(--bg); overflow: hidden; min-width: 0; }
+.card.is-picked { border-color: var(--accent); }
+.card-heading { padding: 12px 14px 7px; display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.card h2 { font-size: 15px; line-height: 1.45; font-weight: 600; margin: 0; }
+.number { color: var(--muted); margin-right: 7px; font-variant-numeric: tabular-nums; font-weight: 400; }
+.category { background: var(--surface); color: var(--muted); padding: 1px 6px; border: 1px solid var(--border); border-radius: 4px; font-size: 11px; flex-shrink: 0; }
+.art { display: flex; width: calc(100% - 24px); height: 172px; align-items: center; justify-content: center; background: var(--preview-bg); border: 0; border-radius: 4px; padding: 10px; margin: 5px 12px 0; }
+.art:hover { background: var(--preview-bg); outline: 1px solid var(--border); }
+.art img { display: block; width: 150px; height: 150px; object-fit: contain; }
+.card[data-id="13"] img { image-rendering: pixelated; }
+.description { color: var(--muted); font-size: 12px; line-height: 1.65; margin: 10px 14px; min-height: 40px; }
+.proof { margin: 0 12px 12px; border: 1px solid var(--border); border-radius: 4px; overflow: hidden; }
+.proof-row { display: flex; align-items: center; gap: 6px; padding: 5px 8px; min-height: 73px; }
+.proof-row.light { background: var(--proof-light); color: var(--proof-light-ink); }
+.proof-row.dark { background: var(--proof-dark); color: var(--proof-dark-ink); }
+.proof-label { font-size: 10px; width: 12px; flex-shrink: 0; }
+.sizes { display: flex; align-items: end; justify-content: space-around; gap: 6px; flex: 1; }
+.size { margin: 0; min-width: 24px; text-align: center; line-height: 1; }
+.size img { display: block; object-fit: contain; margin: 0 auto 3px; }
+.size figcaption { font-size: 10px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.card-actions { display: flex; gap: 8px; padding: 0 12px 12px; }
+.pick { flex: 1; font-size: 12px; padding: 5px 8px; }
+.detail { background: var(--bg); font-size: 12px; padding: 5px 8px; }
+.empty { padding: 60px 20px; border: 1px solid var(--border); border-radius: 6px; color: var(--muted); text-align: center; }
+.selection-bar { position: fixed; inset: auto 0 0; background: var(--bg); border-top: 1px solid var(--border); z-index: 3; }
+.selection-inner { max-width: 1640px; margin: auto; padding: 13px 32px; display: flex; gap: 16px; align-items: center; justify-content: space-between; }
+.selection-copy { min-width: 0; }
+.selection-title { font-size: 12px; color: var(--muted); }
+#selection { font-size: 14px; overflow-wrap: anywhere; }
+.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); flex-shrink: 0; }
+.primary:hover { opacity: .9; background: var(--accent); }
+.footnote { margin: 22px 0 0; color: var(--faint); font-size: 12px; }
+dialog { width: min(820px, calc(100% - 32px)); max-height: calc(100vh - 40px); padding: 24px; color: var(--ink); background: var(--bg); border: 1px solid var(--border); border-radius: 6px; }
+dialog::backdrop { background: var(--overlay); }
+.dialog-top { display: flex; gap: 12px; justify-content: space-between; align-items: center; }
+.dialog-top h2 { font-size: 21px; margin: 0; }
+.dialog-desc { color: var(--muted); margin: 8px 0 16px; }
+.dialog-art { height: min(40vh, 350px); background: var(--preview-bg); border: 1px solid var(--border); border-radius: 5px; display: grid; place-items: center; }
+.dialog-art img { width: min(330px, 100%); height: 100%; max-height: 330px; object-fit: contain; }
+.dialog-proofs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+.dialog-proofs .proof { margin: 0; }
+.dialog-actions { display: flex; gap: 10px; align-items: center; justify-content: space-between; margin-top: 16px; flex-wrap: wrap; }
+.dialog-nav { display: flex; gap: 7px; }
+.dialog-actions a { font-size: 13px; }
+.board main { padding: 24px 24px 20px; max-width: 1640px; }
+.board header { padding-bottom: 15px; margin-bottom: 18px; }
+.board h1 { font-size: 26px; }
+.board .intro { font-size: 13px; }
+.board .toolbar, .board .description, .board .card-actions, .board .selection-bar { display: none; }
+.board .grid { gap: 14px; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.board .card-heading { padding: 10px 12px 5px; }
+.board .card h2 { font-size: 14px; }
+.board .art { height: 144px; padding: 4px; margin-top: 0; }
+.board .art img { width: 136px; height: 136px; }
+.board .proof { display: grid; grid-template-columns: 1fr 1fr; margin: 7px 12px 10px; }
+.board .proof-row { min-height: 58px; padding: 4px 10px; }
+.board .proof-row + .proof-row { border-left: 1px solid var(--border); }
+.board .size:not([data-size="32"]) { display: none; }
+.board .footnote { margin-top: 15px; }
+@media (max-width: 1350px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 1060px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 800px) { main { padding: 24px 18px 120px; } .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } h1 { font-size: 24px; } .selection-inner { padding: 12px 18px; } }
+@media (max-width: 520px) { .grid { grid-template-columns: 1fr; } .dialog-proofs { grid-template-columns: 1fr; } .selection-inner { align-items: start; } .primary { font-size: 12px; padding: 8px; } .dialog-art { height: 240px; } }
+@media print { .toolbar, .selection-bar, .card-actions { display: none; } main { padding: 0; } .card { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">MdPreview / ICON EXPLORATION</div>
+    <h1>20 款圖示設計提案</h1>
+    <p class="intro">從 Markdown 文件、雙欄預覽到幾何字母，探索適合 EXE 與工作列的造型。點擊圖示放大，標記喜歡的編號；下方小圖以實際像素尺寸呈現。</p>
+  </header>
+  <nav class="toolbar" aria-label="選稿控制">
+    <div class="controls" role="group" aria-label="大圖背景">
+      <span class="control-label">大圖背景</span>
+      <button data-background="system" aria-pressed="true">跟隨系統</button>
+      <button data-background="light" aria-pressed="false">淺色</button>
+      <button data-background="dark" aria-pressed="false">深色</button>
+    </div>
+    <div class="controls">
+      <span class="count" id="count">顯示全部 20 款</span>
+      <button id="filter" aria-pressed="false" aria-controls="grid">只看已選</button>
+    </div>
+  </nav>
+  <section class="grid" id="grid" aria-label="圖示設計稿"></section>
+  <p class="empty" id="empty" hidden>還沒有選稿。先回到全部款式，按「加入選稿」標記喜歡的圖示。</p>
+  <p class="footnote">圖稿為獨立透明 PNG。每款下方「淺／深」展示 16、24、32、48 px；總覽圖僅展示 32 px。正式定稿後再製作 Windows 多尺寸 ICO。</p>
+</main>
+<aside class="selection-bar" aria-label="已選設計">
+  <div class="selection-inner">
+    <div class="selection-copy">
+      <div class="selection-title">我的選稿</div>
+      <div id="selection" aria-live="polite">尚未選擇，點選喜歡的款式即可加入。</div>
+    </div>
+    <button class="primary" id="copy">複製選稿編號</button>
+  </div>
+</aside>
+<dialog id="dialog" aria-labelledby="dialog-title">
+  <div class="dialog-top">
+    <h2 id="dialog-title"></h2>
+    <button id="close" aria-label="關閉放大檢視">關閉</button>
+  </div>
+  <p class="dialog-desc" id="dialog-desc"></p>
+  <div class="dialog-art"><img id="dialog-image" alt=""></div>
+  <div class="dialog-proofs" id="dialog-proofs"></div>
+  <div class="dialog-actions">
+    <div class="dialog-nav"><button id="previous">← 上一款</button><button id="next">下一款 →</button></div>
+    <a id="download" download>下載此款 PNG</a>
+    <button id="dialog-pick" aria-pressed="false">加入選稿</button>
+  </div>
+</dialog>
+<script>
+"use strict";
+const concepts = [{"id":"01","name":"經典 Markdown 文件","description":"藍色摺角文件，搭配醒目的 M 與向下箭頭。","category":"文件"},{"id":"02","name":"雙欄即時預覽","description":"左側原始碼、右側閱讀區，直接傳達雙欄預覽。","category":"雙欄"},{"id":"03","name":"文件之眼","description":"文件與眼睛結合，強調開啟即閱讀。","category":"閱讀"},{"id":"04","name":"M 字切角","description":"以粗體 M 與摺角負空間組成純幾何標誌。","category":"字母"},{"id":"05","name":"程式碼文件","description":"紫藍文件與尖括號符號，偏向開發工具。","category":"開發"},{"id":"06","name":"書寫筆尖","description":"筆尖融入文件，兼顧編輯與閱讀。","category":"編輯"},{"id":"07","name":"展開的書","description":"以書頁折線形成 M，偏向閱讀工具。","category":"閱讀"},{"id":"08","name":"Fluent 浮光文件","description":"具有輕微立體層次的藍綠摺角文件。","category":"Fluent"},{"id":"09","name":"層疊預覽卡","description":"前後兩張卡片，象徵原始碼與渲染結果。","category":"雙欄"},{"id":"10","name":"文件放大鏡","description":"閱讀文件的檢視感，辨識直接。","category":"閱讀"},{"id":"11","name":"Mermaid 節點","description":"文件內的簡潔流程節點，呼應圖表功能。","category":"圖表"},{"id":"12","name":"MP 字母徽章","description":"M、P 共用筆畫的緊湊字母圖示。","category":"字母"},{"id":"13","name":"像素文件","description":"復古像素語言，保持文件與 M 的辨識。","category":"像素"},{"id":"14","name":"摺紙 M","description":"用一條摺紙帶構成 M，輕巧而有動感。","category":"摺紙"},{"id":"15","name":"深色負空間","description":"石墨色方塊挖出文件與 M，低調俐落。","category":"字母"},{"id":"16","name":"游標與行標記","description":"文件、藍色選取行與游標，強調同步定位。","category":"編輯"},{"id":"17","name":"專注閱讀框","description":"四角聚焦框包住文件，強調清楚閱讀。","category":"閱讀"},{"id":"18","name":"書籤文件","description":"藍色文件搭配琥珀書籤，溫暖而易辨識。","category":"文件"},{"id":"19","name":"雙向同步","description":"兩個面板與雙向箭頭，突顯編輯預覽同步。","category":"雙欄"},{"id":"20","name":"立體緞帶 M","description":"具有霧面質感的藍紫緞帶 M，較有品牌感。","category":"立體"}];
+const board = new URLSearchParams(location.search).has("board");
+if (board) document.body.classList.add("board");
+const key = "mdpreview-icon-exploration-v1";
+let picked;
+try { picked = new Set(JSON.parse(localStorage.getItem(key) || "[]").filter(id => concepts.some(c => c.id === id))); } catch { picked = new Set(); }
+if (board) picked.clear();
+let onlyPicked = false;
+let current = 0;
+const grid = document.getElementById("grid");
+const dialog = document.getElementById("dialog");
+const imagePath = id => "mdpreview-" + id + ".png";
+function sizes(c) {
+  return '<div class="sizes">' + [16, 24, 32, 48].map(size =>
+    '<figure class="size" data-size="' + size + '"><img src="' + imagePath(c.id) + '" width="' + size + '" height="' + size + '" alt=""><figcaption>' + size + '</figcaption></figure>'
+  ).join("") + '</div>';
+}
+function proof(c, mode) {
+  return '<div class="proof-row ' + mode + '"><span class="proof-label">' + (mode === "light" ? "淺" : "深") + '</span>' + sizes(c) + '</div>';
+}
+grid.innerHTML = concepts.map(c =>
+  '<article class="card" data-id="' + c.id + '">' +
+  '<div class="card-heading"><h2><span class="number">' + c.id + '</span>' + c.name + '</h2><span class="category">' + c.category + '</span></div>' +
+  '<button class="art" data-open="' + c.id + '" aria-label="放大 ' + c.id + ' ' + c.name + '"><img src="' + imagePath(c.id) + '" width="150" height="150" alt="' + c.name + '" decoding="sync"></button>' +
+  '<p class="description">' + c.description + '</p>' +
+  '<div class="proof" aria-label="淺色與深色工作列尺寸預覽">' + proof(c, "light") + proof(c, "dark") + '</div>' +
+  '<div class="card-actions"><button class="pick" data-pick="' + c.id + '" aria-pressed="false">加入選稿</button><button class="detail" data-open="' + c.id + '">放大</button></div>' +
+  '</article>'
+).join("");
+function update() {
+  document.querySelectorAll(".card").forEach(card => {
+    const selected = picked.has(card.dataset.id);
+    card.classList.toggle("is-picked", selected);
+    card.hidden = onlyPicked && !selected;
+  });
+  document.querySelectorAll("[data-pick]").forEach(button => {
+    const selected = picked.has(button.dataset.pick);
+    button.setAttribute("aria-pressed", String(selected));
+    button.textContent = selected ? "已選 ✓" : "加入選稿";
+  });
+  document.getElementById("count").textContent = onlyPicked ? "顯示已選 " + picked.size + " 款" : "顯示全部 20 款";
+  document.getElementById("empty").hidden = !(onlyPicked && picked.size === 0);
+  document.getElementById("selection").textContent = picked.size ? Array.from(picked).sort().join(" · ") : "尚未選擇，點選喜歡的款式即可加入。";
+  const selected = picked.has(concepts[current].id);
+  document.getElementById("dialog-pick").setAttribute("aria-pressed", String(selected));
+  document.getElementById("dialog-pick").textContent = selected ? "已選 ✓" : "加入選稿";
+  if (!board) { try { localStorage.setItem(key, JSON.stringify(Array.from(picked))); } catch {} }
+}
+function toggle(id) { picked.has(id) ? picked.delete(id) : picked.add(id); update(); }
+function show(index) {
+  current = (index + concepts.length) % concepts.length;
+  const c = concepts[current];
+  document.getElementById("dialog-title").textContent = c.id + "  " + c.name;
+  document.getElementById("dialog-desc").textContent = c.description;
+  document.getElementById("dialog-image").src = imagePath(c.id);
+  document.getElementById("dialog-image").alt = c.name;
+  document.getElementById("dialog-image").style.imageRendering = c.id === "13" ? "pixelated" : "auto";
+  document.getElementById("dialog-proofs").innerHTML = '<div class="proof">' + proof(c, "light") + '</div><div class="proof">' + proof(c, "dark") + '</div>';
+  const download = document.getElementById("download");
+  download.href = imagePath(c.id);
+  download.download = "MdPreview-" + c.id + ".png";
+  update();
+  if (!dialog.open) dialog.showModal();
+}
+grid.addEventListener("click", event => {
+  const pick = event.target.closest("[data-pick]");
+  if (pick) return toggle(pick.dataset.pick);
+  const open = event.target.closest("[data-open]");
+  if (open) show(concepts.findIndex(c => c.id === open.dataset.open));
+});
+document.querySelectorAll("[data-background]").forEach(button => button.addEventListener("click", () => {
+  document.body.dataset.preview = button.dataset.background;
+  document.querySelectorAll("[data-background]").forEach(other => other.setAttribute("aria-pressed", String(other === button)));
+}));
+document.getElementById("filter").addEventListener("click", event => {
+  onlyPicked = !onlyPicked;
+  event.currentTarget.setAttribute("aria-pressed", String(onlyPicked));
+  event.currentTarget.textContent = onlyPicked ? "返回全部" : "只看已選";
+  update();
+});
+document.getElementById("close").addEventListener("click", () => dialog.close());
+dialog.addEventListener("click", event => { if (event.target === dialog) dialog.close(); });
+document.getElementById("previous").addEventListener("click", () => show(current - 1));
+document.getElementById("next").addEventListener("click", () => show(current + 1));
+document.getElementById("dialog-pick").addEventListener("click", () => toggle(concepts[current].id));
+dialog.addEventListener("keydown", event => {
+  if (event.key === "ArrowLeft") { event.preventDefault(); show(current - 1); }
+  if (event.key === "ArrowRight") { event.preventDefault(); show(current + 1); }
+});
+document.getElementById("copy").addEventListener("click", async event => {
+  const button = event.currentTarget;
+  if (!picked.size) { button.textContent = "請先加入喜歡的款式"; setTimeout(() => button.textContent = "複製選稿編號", 2200); return; }
+  const text = "MdPreview 圖示選稿：" + Array.from(picked).sort().join("、");
+  let copied = false;
+  try { await navigator.clipboard.writeText(text); copied = true; } catch {
+    const field = document.createElement("textarea");
+    field.value = text;
+    field.style.position = "fixed";
+    field.style.left = "-9999px";
+    document.body.appendChild(field);
+    field.select();
+    copied = document.execCommand("copy");
+    field.remove();
+  }
+  button.textContent = copied ? "已複製編號" : "請複製左側編號";
+  setTimeout(() => button.textContent = "複製選稿編號", 2200);
+});
+update();
+window.iconGallery = { concepts, show, toggle, picked };
+</script>
+</body>
+</html>

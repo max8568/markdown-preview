@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self' https: http: data:">
+<title>MdPreview</title>
+<link rel="stylesheet" href="lib/hljs-github.min.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+  <div id="editor-wrap">
+    <textarea id="editor" spellcheck="false" readonly></textarea>
+    <div id="editor-hl" class="line-hl"></div>
+  </div>
+  <div id="splitter" title="拖曳調整寬度"></div>
+  <div id="preview-pane"><article id="preview" class="markdown-body"></article></div>
+</div>
+<script src="lib/markdown-it.min.js"></script>
+<script src="lib/highlight.min.js"></script>
+<script src="lib/mermaid.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

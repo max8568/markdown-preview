@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <path d="M58 20H164L210 66V226A10 10 0 0 1 200 236H58A10 10 0 0 1 48 226V30A10 10 0 0 1 58 20Z" fill="#fff" stroke="#57606a" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M164 20V58A8 8 0 0 0 172 66H210" fill="#d0d7de" stroke="#57606a" stroke-width="8" stroke-linejoin="round"/>
+  <rect x="76" y="86" width="90" height="10" rx="5" fill="#8c959f"/>
+  <rect x="76" y="110" width="70" height="10" rx="5" fill="#8c959f"/>
+  <rect x="28" y="140" width="164" height="72" rx="12" fill="#0969da"/>
+  <text x="110" y="196" text-anchor="middle" font-family="Segoe UI, Arial" font-weight="900" font-size="58" fill="#fff">MD</text>
+</svg>

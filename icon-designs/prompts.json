@@ -1,0 +1,160 @@
+{
+  "tool": "built-in image_gen",
+  "intendedUse": "MdPreview EXE and Windows taskbar icon proposals",
+  "concepts": [
+    {
+      "id": "01",
+      "name": "經典 Markdown 文件",
+      "description": "藍色摺角文件，搭配醒目的 M 與向下箭頭。",
+      "concept": "A single upright document icon, white paper face with a folded upper-right corner, sturdy cobalt-blue outer silhouette and a big bold dark-cobalt capital M plus a simple downward arrow in the lower half. Flat, contemporary Windows productivity icon. The M and down arrow are the only glyphs. Crisp and very readable.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A single upright document icon, white paper face with a folded upper-right corner, sturdy cobalt-blue outer silhouette and a big bold dark-cobalt capital M plus a simple downward arrow in the lower half. Flat, contemporary Windows productivity icon. The M and down arrow are the only glyphs. Crisp and very readable."
+    },
+    {
+      "id": "02",
+      "name": "雙欄即時預覽",
+      "description": "左側原始碼、右側閱讀區，直接傳達雙欄預覽。",
+      "concept": "A single rounded-square cobalt and cyan app tile depicting two equal vertical panes. Left pane has two bold white angle brackets forming a code symbol, right pane has three short thick white reading lines. A clear central divider. Minimal geometric flat design, highly legible at 24 pixels, no fine UI chrome.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A single rounded-square cobalt and cyan app tile depicting two equal vertical panes. Left pane has two bold white angle brackets forming a code symbol, right pane has three short thick white reading lines. A clear central divider. Minimal geometric flat design, highly legible at 24 pixels, no fine UI chrome."
+    },
+    {
+      "id": "03",
+      "name": "文件之眼",
+      "description": "文件與眼睛結合，強調開啟即閱讀。",
+      "concept": "A teal and deep-blue folded paper document whose central symbol is one large elegantly simplified eye. The eye has a white almond shape and a solid cobalt circular pupil. Geometric flat icon with thick shapes. The folded page silhouette and eye are balanced as one compact recognizable mark.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A teal and deep-blue folded paper document whose central symbol is one large elegantly simplified eye. The eye has a white almond shape and a solid cobalt circular pupil. Geometric flat icon with thick shapes. The folded page silhouette and eye are balanced as one compact recognizable mark."
+    },
+    {
+      "id": "04",
+      "name": "M 字切角",
+      "description": "以粗體 M 與摺角負空間組成純幾何標誌。",
+      "concept": "A bold custom geometric capital M monogram as a cobalt-blue rounded-square icon. Cut the upper-right corner of the M into a white folded-document negative-space triangle. The monogram occupies most of the tile. Flat graphic geometry, striking silhouette, balanced negative space, one single unified mark, no other glyphs.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A bold custom geometric capital M monogram as a cobalt-blue rounded-square icon. Cut the upper-right corner of the M into a white folded-document negative-space triangle. The monogram occupies most of the tile. Flat graphic geometry, striking silhouette, balanced negative space, one single unified mark, no other glyphs."
+    },
+    {
+      "id": "05",
+      "name": "程式碼文件",
+      "description": "紫藍文件與尖括號符號，偏向開發工具。",
+      "concept": "A rich indigo folded document silhouette with two large white angle brackets < > centered on its face. Two small bold cyan reading strokes under the brackets. Modern minimal developer utility icon, chunky and clear rather than thin lines. Gentle corner rounding, flat two-tone vector-like rendering.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A rich indigo folded document silhouette with two large white angle brackets < > centered on its face. Two small bold cyan reading strokes under the brackets. Modern minimal developer utility icon, chunky and clear rather than thin lines. Gentle corner rounding, flat two-tone vector-like rendering."
+    },
+    {
+      "id": "06",
+      "name": "書寫筆尖",
+      "description": "筆尖融入文件，兼顧編輯與閱讀。",
+      "concept": "One compact icon combining a pale mint document sheet and a deep teal fountain-pen nib cutting diagonally across its lower-right portion. The nib and document are deliberately simplified into bold geometric shapes with one white slit. A cobalt fold at top right. Flat polished productivity icon, no handwriting or text.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: One compact icon combining a pale mint document sheet and a deep teal fountain-pen nib cutting diagonally across its lower-right portion. The nib and document are deliberately simplified into bold geometric shapes with one white slit. A cobalt fold at top right. Flat polished productivity icon, no handwriting or text."
+    },
+    {
+      "id": "07",
+      "name": "展開的書",
+      "description": "以書頁折線形成 M，偏向閱讀工具。",
+      "concept": "An open book icon formed from two bold cobalt-blue pages with a cyan inner gutter. The top edges form a subtle capital M silhouette. White inset page faces with just one thick short navy line each. Symmetrical, friendly, polished flat icon with a compact wide silhouette and no text.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: An open book icon formed from two bold cobalt-blue pages with a cyan inner gutter. The top edges form a subtle capital M silhouette. White inset page faces with just one thick short navy line each. Symmetrical, friendly, polished flat icon with a compact wide silhouette and no text."
+    },
+    {
+      "id": "08",
+      "name": "Fluent 浮光文件",
+      "description": "具有輕微立體層次的藍綠摺角文件。",
+      "concept": "A contemporary Windows Fluent-inspired app icon: a single softly rounded upright folded document, rich azure-to-cyan material, luminous mint folded corner, restrained dimensional extrusion and soft internal shading. One large simple white Markdown M and downward arrow on its face. Clean crisp silhouette, premium native desktop feel. No ground plane or surrounding cast shadow.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A contemporary Windows Fluent-inspired app icon: a single softly rounded upright folded document, rich azure-to-cyan material, luminous mint folded corner, restrained dimensional extrusion and soft internal shading. One large simple white Markdown M and downward arrow on its face. Clean crisp silhouette, premium native desktop feel. No ground plane or surrounding cast shadow."
+    },
+    {
+      "id": "09",
+      "name": "層疊預覽卡",
+      "description": "前後兩張卡片，象徵原始碼與渲染結果。",
+      "concept": "Two overlapping rounded document cards arranged as a single compact icon: the back card deep indigo with two bold white angle brackets, offset slightly upper-left; the front card bright periwinkle and white, offset lower-right, with three bold blue reading lines. Restrained isometric depth, polished Windows app icon, very simple geometry.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: Two overlapping rounded document cards arranged as a single compact icon: the back card deep indigo with two bold white angle brackets, offset slightly upper-left; the front card bright periwinkle and white, offset lower-right, with three bold blue reading lines. Restrained isometric depth, polished Windows app icon, very simple geometry."
+    },
+    {
+      "id": "10",
+      "name": "文件放大鏡",
+      "description": "閱讀文件的檢視感，辨識直接。",
+      "concept": "A chunky folded document silhouette in cobalt blue paired with a large cyan magnifying glass across its lower-right corner. The lens center is transparent with a single bold navy reading stroke visible. Minimal flat shapes, clear document plus inspection metaphor, strong small-size readability, not a search bar.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A chunky folded document silhouette in cobalt blue paired with a large cyan magnifying glass across its lower-right corner. The lens center is transparent with a single bold navy reading stroke visible. Minimal flat shapes, clear document plus inspection metaphor, strong small-size readability, not a search bar."
+    },
+    {
+      "id": "11",
+      "name": "Mermaid 節點",
+      "description": "文件內的簡潔流程節點，呼應圖表功能。",
+      "concept": "A navy folded-paper app icon containing a simple bright cyan flowchart: one large top rounded rectangle connected by thick stems to two smaller bottom rounded rectangles. Three nodes only, symmetrical, bold geometry, no labels. A pale mint folded corner unifies the document silhouette. Flat geometric productivity icon.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A navy folded-paper app icon containing a simple bright cyan flowchart: one large top rounded rectangle connected by thick stems to two smaller bottom rounded rectangles. Three nodes only, symmetrical, bold geometry, no labels. A pale mint folded corner unifies the document silhouette. Flat geometric productivity icon."
+    },
+    {
+      "id": "12",
+      "name": "MP 字母徽章",
+      "description": "M、P 共用筆畫的緊湊字母圖示。",
+      "concept": "A custom unified MP monogram built from one continuous thick cobalt-blue ribbon on a rounded light-blue square. M and P must share their central stem and read as one geometric icon, not separate typeset letters. Slight cyan accent on the P bowl. Flat, compact, strong silhouette, sophisticated typography-led Windows utility mark.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A custom unified MP monogram built from one continuous thick cobalt-blue ribbon on a rounded light-blue square. M and P must share their central stem and read as one geometric icon, not separate typeset letters. Slight cyan accent on the P bowl. Flat, compact, strong silhouette, sophisticated typography-led Windows utility mark."
+    },
+    {
+      "id": "13",
+      "name": "像素文件",
+      "description": "復古像素語言，保持文件與 M 的辨識。",
+      "concept": "A deliberately pixel-art Windows utility icon of a folded document: chunky navy pixel outline, mint and pale-cyan paper fill, one big dark-blue pixel capital M. Perfectly square pixel edges, 32-by-32-pixel aesthetic enlarged with hard nearest-neighbor edges. Compact readable silhouette, restrained 4-color palette, no gradients or other symbols.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A deliberately pixel-art Windows utility icon of a folded document: chunky navy pixel outline, mint and pale-cyan paper fill, one big dark-blue pixel capital M. Perfectly square pixel edges, 32-by-32-pixel aesthetic enlarged with hard nearest-neighbor edges. Compact readable silhouette, restrained 4-color palette, no gradients or other symbols."
+    },
+    {
+      "id": "14",
+      "name": "摺紙 M",
+      "description": "用一條摺紙帶構成 M，輕巧而有動感。",
+      "concept": "A capital M sculpted from one folded paper ribbon, alternating deep cobalt and cyan faces with a pale blue central fold. No enclosing tile. Strong compact geometric zigzag silhouette, very restrained origami dimensionality, crisp folded edges, modern application icon, no text beyond the M-shaped symbol, no scene or floor.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A capital M sculpted from one folded paper ribbon, alternating deep cobalt and cyan faces with a pale blue central fold. No enclosing tile. Strong compact geometric zigzag silhouette, very restrained origami dimensionality, crisp folded edges, modern application icon, no text beyond the M-shaped symbol, no scene or floor."
+    },
+    {
+      "id": "15",
+      "name": "深色負空間",
+      "description": "石墨色方塊挖出文件與 M，低調俐落。",
+      "concept": "A graphite-charcoal rounded-square app tile with a crisp white negative-space upright document cutout, containing one large cobalt geometric M shape. A single small cyan folded-corner triangle. Extremely minimal and bold, high contrast on both light and dark taskbars, premium understated flat icon.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A graphite-charcoal rounded-square app tile with a crisp white negative-space upright document cutout, containing one large cobalt geometric M shape. A single small cyan folded-corner triangle. Extremely minimal and bold, high contrast on both light and dark taskbars, premium understated flat icon."
+    },
+    {
+      "id": "16",
+      "name": "游標與行標記",
+      "description": "文件、藍色選取行與游標，強調同步定位。",
+      "concept": "One upright white document with a sturdy cobalt border and a folded blue corner. Three thick slate-blue text-line bars; the center line sits in a broad bright cyan highlight band. A large simple cobalt caret pointer overlaps the band at lower-right. Compact geometric editing icon with a clean silhouette and no letters.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: One upright white document with a sturdy cobalt border and a folded blue corner. Three thick slate-blue text-line bars; the center line sits in a broad bright cyan highlight band. A large simple cobalt caret pointer overlaps the band at lower-right. Compact geometric editing icon with a clean silhouette and no letters."
+    },
+    {
+      "id": "17",
+      "name": "專注閱讀框",
+      "description": "四角聚焦框包住文件，強調清楚閱讀。",
+      "concept": "A simple pale-blue upright document inside four bold separated cobalt focus brackets, with two thick indigo reading bars on the page. The four outer corner shapes form a compact rounded-square silhouette without a solid tile. A small cyan folded document corner. Flat optical-focus metaphor, generous spacing and bold forms.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A simple pale-blue upright document inside four bold separated cobalt focus brackets, with two thick indigo reading bars on the page. The four outer corner shapes form a compact rounded-square silhouette without a solid tile. A small cyan folded document corner. Flat optical-focus metaphor, generous spacing and bold forms."
+    },
+    {
+      "id": "18",
+      "name": "書籤文件",
+      "description": "藍色文件搭配琥珀書籤，溫暖而易辨識。",
+      "concept": "A single compact upright cobalt-blue document with a pale blue folded corner and a large amber-gold bookmark ribbon descending from the upper-right edge. One broad white reading-line bar near the center. Two-tone polished flat productivity app icon, bold strong silhouette, restrained warm accent, no text.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A single compact upright cobalt-blue document with a pale blue folded corner and a large amber-gold bookmark ribbon descending from the upper-right edge. One broad white reading-line bar near the center. Two-tone polished flat productivity app icon, bold strong silhouette, restrained warm accent, no text."
+    },
+    {
+      "id": "19",
+      "name": "雙向同步",
+      "description": "兩個面板與雙向箭頭，突顯編輯預覽同步。",
+      "concept": "Two chunky rounded vertical panels in navy and cyan, side by side, unified by one bold white horizontal double-headed arrow crossing their shared middle. The left panel has a very simple white angle bracket near the top and right panel one white reading stroke near the bottom. Clean flat geometric icon, synchronized source-preview metaphor.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: Two chunky rounded vertical panels in navy and cyan, side by side, unified by one bold white horizontal double-headed arrow crossing their shared middle. The left panel has a very simple white angle bracket near the top and right panel one white reading stroke near the bottom. Clean flat geometric icon, synchronized source-preview metaphor."
+    },
+    {
+      "id": "20",
+      "name": "立體緞帶 M",
+      "description": "具有霧面質感的藍紫緞帶 M，較有品牌感。",
+      "concept": "A sculptural chunky capital M made from a folded satin ribbon in cobalt blue and violet, with subtle cyan highlights on the bevels. A single unified freestanding monogram, compact and nearly square, restrained soft 3D depth with crisp readable contours, contemporary polished native Windows app icon. No enclosing circle, no floor, no external shadow.",
+      "prompt": "Use case: logo-brand. Asset type: a SINGLE Windows desktop application icon concept for MdPreview, a local Markdown editor with live preview, used for both an EXE and taskbar. Create one icon only, square 1024x1024 composition. Truly transparent background with alpha; no checkerboard rendered into pixels. Center the icon with consistent approximately 10% transparent safe margin on all sides, icon occupies 80% of canvas. Bold simple forms that survive 16, 24, 32 and 48 pixel display. Precise clean contours; no fine texture or tiny details. No app name, no labels, no numbers, no watermark, no scenery, no presentation board, no multiple icons, no taskbar mockup. Do not add other company marks. Design concept: A sculptural chunky capital M made from a folded satin ribbon in cobalt blue and violet, with subtle cyan highlights on the bevels. A single unified freestanding monogram, compact and nearly square, restrained soft 3D depth with crisp readable contours, contemporary polished native Windows app icon. No enclosing circle, no floor, no external shadow."
+    }
+  ],
+  "refinements": [
+    {
+      "id": "03",
+      "prompt": "Use case: precise-object-edit. Edit target: the supplied teal document-eye icon. Correct one defect only: remove the dark fuzzy smudge and accidental transparent hole in the upper-left area above the eye. Fill that entire area with the same smooth solid teal as the surrounding document face. Preserve the document silhouette, blue folded upper-right corner, white eye, blue pupil, all their positions and geometry, and the transparent outer background. Keep the entire paper face fully opaque and clean. This is a single Windows icon, no text or extra elements. Return a transparent PNG."
+    },
+    {
+      "id": "06",
+      "prompt": "Use case: precise-object-edit. Edit the supplied mint document and teal fountain pen nib app icon. Remove the blurry dark cloudy discoloration in the upper-left part of the mint page. Make the entire exposed mint paper face clean and uniformly pale mint, with only very subtle smooth intentional shading. Remove stray fringe specks outside the silhouette. Preserve the cobalt folded corner, the dark teal pen nib, its white slit and hole, the exact overall shape, size, and positions. Keep the outside genuinely transparent. One icon, no added symbols or text."
+    },
+    {
+      "id": "15",
+      "prompt": "Use case: precise-object-edit. Edit the supplied graphite square / white document / blue M app icon. Remove the faint gray smudge in the upper-center part of the white document. Make the entire white document face clean opaque white. Preserve the graphite rounded-square tile, the cyan folded corner, blue M, all geometry, exact positions, and outer transparency. Keep the silhouette crisp and bold, one icon only, no added elements or text."
+    }
+  ]
+}
