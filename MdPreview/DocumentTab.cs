@@ -181,7 +181,7 @@ sealed class DocumentTab : TabPage
         }
     }
 
-    public async Task<bool> ConfirmCloseAsync(bool selectBeforePrompt)
+    public async Task<bool> ConfirmCloseAsync(bool restoreSelection)
     {
         if (!ready || IsDisposed) return true;
         var state = await ReadEditorAsync();
@@ -189,10 +189,21 @@ sealed class DocumentTab : TabPage
         if (state == null) return false;
         if (!Dirty) return true;
 
-        if (selectBeforePrompt && Parent is TabControl tabs) tabs.SelectedTab = this;
-        var answer = MessageBox.Show(FindForm(), $"檔案尚未儲存，要存檔嗎？\n\n{FilePath}", "MdPreview",
-            MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
-        return answer == DialogResult.No || (answer == DialogResult.Yes && Save(state) && !Dirty);
+        var tabs = Parent as TabControl;
+        var previousTab = tabs?.SelectedTab;
+        if (tabs != null) tabs.SelectedTab = this;
+        try
+        {
+            var answer = MessageBox.Show(FindForm(), $"檔案尚未儲存，要存檔嗎？\n\n{FilePath}", "MdPreview",
+                MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
+            return answer == DialogResult.No || (answer == DialogResult.Yes && Save(state) && !Dirty);
+        }
+        finally
+        {
+            if (restoreSelection && tabs is { IsDisposed: false } && previousTab != null &&
+                previousTab != this && tabs.TabPages.Contains(previousTab))
+                tabs.SelectedTab = previousTab;
+        }
     }
 
     void UpdateRevision(int revision)

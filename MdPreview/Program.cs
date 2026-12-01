@@ -39,7 +39,11 @@ static class Program
         protected override void OnCreateMainForm()
         {
             var form = new MainForm();
-            form.Shown += (_, _) => form.OpenStartupFiles(CommandLineArgs);
+            form.Shown += (_, _) =>
+            {
+                if (CommandLineArgs.Count > 0) RaiseWindowIfInactive(form);
+                form.OpenStartupFiles(CommandLineArgs);
+            };
             MainForm = form;
         }
 
@@ -47,7 +51,17 @@ static class Program
         {
             if (MainForm is not MainForm { IsDisposed: false, Disposing: false } form) return;
             base.OnStartupNextInstance(e);
+            if (e.CommandLine.Count > 0 && e.BringToForeground) RaiseWindowIfInactive(form);
             form.OpenFiles(e.CommandLine);
+        }
+
+        static void RaiseWindowIfInactive(MainForm form)
+        {
+            if (Form.ActiveForm == form || form.TopMost) return;
+
+            // Windows 可能拒絕背景視窗取得焦點，短暫置頂仍能將視窗移到前面。
+            form.TopMost = true;
+            form.TopMost = false;
         }
     }
 }

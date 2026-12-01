@@ -50,7 +50,6 @@ class MainForm : Form
             if (e.Button == MouseButtons.Middle) middleClickTab = GetTabAt(e.Location);
         };
         tabs.MouseClick += OnTabsMouseClick;
-        tabs.MouseDoubleClick += OnTabsMouseClick;
         tabs.MouseCaptureChanged += (_, _) => middleClickTab = null;
         tabs.SelectedIndexChanged += (_, _) =>
         {
@@ -238,7 +237,7 @@ class MainForm : Form
         {
             foreach (var tab in documents)
             {
-                if (!await tab.ConfirmCloseAsync(selectBeforePrompt: closeWindow)) return;
+                if (!await tab.ConfirmCloseAsync(restoreSelection: !closeWindow)) return;
             }
 
             if (closeWindow && pendingFiles.Count == 0)
